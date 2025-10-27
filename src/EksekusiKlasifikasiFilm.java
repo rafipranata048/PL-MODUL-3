@@ -51,5 +51,6 @@ public class EksekusiKlasifikasiFilm {
         }finally {
             scanner.close();
         }
+        System.out.println("FILM BERHASIL DITAMBAHKAN !!!");
     }
 }
